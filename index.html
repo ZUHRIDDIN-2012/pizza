@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIZZA GOLD | Доставка №1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-animation"></div>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">PIZZA<span>GOLD</span></div>
+            
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Поиск по меню...">
+            </div>
+
+            <div class="header-right">
+                <button class="cart-btn" id="cartOpenBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="menu-nav">
+        <div class="container nav-flex" id="catBar">
+            </div>
+    </nav>
+
+    <section class="hero container">
+        <div class="banner">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070&auto=format&fit=crop" alt="Promo" class="banner-img">
+            <div class="banner-content">
+                <h1>Скидка $5 по промокоду</h1>
+                <div class="promo-badge">SALOM30</div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 id="currentCategoryTitle">Пицца</h2>
+        <div class="menu-grid" id="productGrid">
+            </div>
+    </main>
+
+    <section class="info-section container">
+        <div class="booking-card">
+            <h3><i class="fas fa-calendar-alt"></i> Забронировать стол</h3>
+            <form id="bookingForm">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="number" placeholder="Кол-во гостей" required>
+                <input type="datetime-local" required>
+                <button type="submit" class="main-btn">Заказать</button>
+            </form>
+        </div>
+
+        <div class="reviews-card">
+            <h3><i class="fas fa-star"></i> Отзывы гостей</h3>
+            <div class="review">
+                <div class="stars">★★★★★</div>
+                <p>"Самая быстрая доставка и очень сочная пицца!"</p>
+                <span>- Александр</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-container container">
+        <h3>Мы на карте</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d191885.5026367803!2d69.1392823396657!3d41.28251254645229!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc379e9d3%3A0xa5a99712959ee37f!2zVGFzaGtlbnQsIFV6YmVraXN0YW4!5e0!3m2!1sen!2s!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Корзина</h2>
+            <button id="cartCloseBtn">&times;</button>
+        </div>
+        <div id="cartItemsList" class="cart-list">
+            </div>
+        <div class="cart-footer">
+            <div class="promo-box">
+                <input type="text" id="promoInput" placeholder="Промокод">
+                <button onclick="applyPromo()">OK</button>
+            </div>
+            <div class="total-box">
+                <span>Итого:</span>
+                <span id="totalDisplay">0 $</span>
+            </div>
+            <button class="checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
